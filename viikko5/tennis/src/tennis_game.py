@@ -38,9 +38,9 @@ class TennisGame:
                 return "Deuce"
             case 1:
                 return "Advantage player1"
-            case 2 | 3 | 4:
+            case _ if difference >= 2:
                 return "Win for player1"
-            case -2 | -3 | -4:
+            case _ if difference <= -2:
                 return "Win for player2"
 
     def get_score(self):
